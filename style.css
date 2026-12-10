@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3f7f4;
+    background-image: url("../images/bgimage.png");
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+
+nav {
+    background-color: #2d4a3e;
+    text-align: center;
+}
+
+nav a {
+    width: 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 50px;
+    height: 50px;
+    background-color: #3e6353;
+    display: inline-block;
+    text-decoration: none;
+}
+
+nav a.active {
+    background-color: #f3f7f4;
+    color: #2d4a3e;
+    cursor: default;
+}
+
+
+.centerContent {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #2d4a3e;
+    font-size: 34px;
+}
+
+h2 {
+    color: #3e6353;
+    font-size: 24px;
+}
+
+h3 {
+    color: #4f7a67;
+    font-size: 20px;
+}
+
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: #333333;
+}
+
+.highlightText {
+    color: #2b6cb0;
+}
+
+#bannerPic {
+    width: 60%;
+    max-width: 500px;
+}
+
+#conceptPic {
+    width: 55%;
+    max-width: 480px;
+}
+
+#conceptPic1 {
+    width: 85%;
+    max-width: 1400px;
+}
+
+#practicePic {
+    width: 55%;
+    max-width: 480px;
+}
+
+
+
+#toolDiv {
+    text-align: center;
+    padding: 20px;
+}
+
+#toolContent {
+    background-color: #e1ece5;
+    width: 85%;
+    max-width: 480px;
+    margin: auto;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #2d4a3e;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        width: 100%;
+        border-bottom: 1px solid #888888;
+    }
+}
+
+\\
+.quizBox {
+	max-width: 800px;
+	margin: 20px auto;
+	padding: 20px;
+	background-color: white;
+	border: 2px solid #a12424;
+}
+
+.quizBox {
+	max-width: 800px;
+	margin: 20px auto;
+	padding: 20px;
+	background-color: white;
+	border: 2px solid #a12424;
+}
+
+.quizBox h1, .quizBox h2 {
+	color: #a12424;
+}
+
+.quizBox p {
+	color: black;
+	font-size: 18px;
+}
+
+.quizBox .scaleNote {
+	font-size: 14px;
+	color: #555555;
+}
+
+.question {
+	padding: 8px;
+	margin-bottom: 10px;
+	border: 1px solid #cccccc;
+}
+
+.missing {
+	border: 2px solid red;
+	background-color: #ffe6e6;
+}
+
+.options label {
+	margin-right: 12px;
+	font-size: 18px;
+}
+
+#submitBtn, #resetBtn {
+	font-size: 18px;
+	padding: 8px 20px;
+	margin-top: 10px;
+	cursor: pointer;
+}
+
+#warning {
+	color: red;
+	font-weight: bold;
+}
+
+#result {
+	display: none;
+	margin-top: 20px;
+}
+
+.barBack {
+	width: 100%;
+	height: 24px;
+	background-color: #dddddd;
+}
+
+.barFill {
+	height: 24px;
+	background-color: #a12424;
+}
+
+.dimName {
+	font-weight: bold;
+	margin-bottom: 4px;
+}
+
+.tip {
+	margin-top: 4px;
+}
+
+.citation {
+	color: black;
+	font-size: 14px;
+	background-color: white;
+}
+

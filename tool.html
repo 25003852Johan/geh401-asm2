@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正向心理學與正念靜觀 - 身心檢測</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script type="text/javascript" src="wellness.js" charset="utf-8"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">首頁與歷史</a>
+        <a href="concepts.html">核心概念</a>
+        <a href="mindfulness.html">正念練習</a>
+        <a href="application.html">正向應用</a>
+        <a href="quiz.html" >自我測驗</a>
+        <a href="tool.html" class="active">身心檢測</a>
+        <a href="references.html">參考資料</a>
+    </nav>
+
+    <div id="toolDiv">
+        <h1>身心壓力與睡眠互動檢測區</h1>
+        <p>請輸入你今天的「主觀壓力指數」與「昨晚睡眠時數」，系統將為你計算身心負荷並提供專屬建議。</p>
+        <p>快速自我檢視是照顧自己身心健康的簡單方法（Lyubomirsky et al., 2005）；輸入後系統會即時計算身心負荷，並提供對應的感恩日記或正念練習建議。</p>
+        <p class="citation">此檢測公式只作示範用途，並非醫療或心理評估。資料來源：Lyubomirsky et al. (2005)，引述自 Lai (2019) PSY 209 講義，Week 2, p. 6。</p>
+
+        <div id="toolContent">
+            <h6>請輸入今日壓力指數 (1 分代表極輕鬆，10 分代表極大壓力)</h6>
+            <input type="number" value="5" id="stressField"><p>
+
+            <h6>請輸入昨晚睡眠時數 (小時，例如 7.5)</h6>
+            <input type="number" value="7" id="sleepField"><p>
+
+            <h6>檢測結果與專屬正念/正向建議</h6>
+            <input type="text" id="resultField" size="65" readonly><p>
+
+            <input type="button" id="checkButton" onclick="checkWellness()" value="立即檢測身心狀態">
+        </div>
+    </div>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 GEH401 Group Project - 正向心理學與正念靜觀推廣</p>
+    </footer>
+</body>
+</html>
